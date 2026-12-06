@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 17th, Pravesh</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Inter:wght@300;400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#05060a;--gold:#d8bd8a;--gold2:#f3e2b8;--ivory:#f3ead8;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--hand:'Caveat',cursive;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:300;overflow-x:hidden}
+body.lock{overflow:hidden;height:100%}
+section{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12vh 7vw;gap:2.2vh;overflow:hidden}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:300;line-height:1.06}
+.big{font-size:clamp(2.6rem,9vw,7rem)}.mid{font-size:clamp(1.5rem,4.4vw,3rem)}
+.small{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+em{font-style:italic;color:var(--gold2)}
+.r{opacity:0;transform:translateY(30px);filter:blur(5px);transition:opacity 1.2s,transform 1.2s,filter 1.2s}.r.in{opacity:1;transform:none;filter:none}
+.btn{font:400 .75rem var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);background:none;border:1px solid var(--gold);padding:1.1rem 2.1rem;cursor:pointer;transition:.5s;border-radius:2px}
+.btn:hover{background:var(--gold);color:var(--ink);box-shadow:0 0 40px #d8bd8a55}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
+#music{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:14px;z-index:70;font-size:.62rem;padding:.7rem 1rem;background:#05060add}
+#intro{position:fixed;inset:0;z-index:80;background:radial-gradient(ellipse at 50% 40%,#1a140a,#000 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.6rem;transition:opacity 1.2s;padding:8vw}
+.sweep{background:linear-gradient(100deg,#8a7650 20%,#fff6dc 45%,#d8bd8a 55%,#8a7650 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sw 5s ease-in-out infinite}
+@keyframes sw{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+.n17{font:300 clamp(7rem,32vw,19rem)/.85 var(--serif)}
+#hero{background:radial-gradient(ellipse at 50% 40%,#17120a,var(--ink) 70%)}
+/* cake */
+#cake{background:radial-gradient(ellipse at 50% 60%,#14100a,var(--ink) 70%)}
+#cake svg{width:min(380px,80vw);cursor:pointer;overflow:visible}
+.fl{transform-origin:center bottom;transform-box:fill-box;animation:fk .5s ease-in-out infinite alternate;transition:opacity .5s}
+@keyframes fk{to{transform:scale(1.15,.9) rotate(4deg)}}
+.out .fl{opacity:0;animation:none}
+#cmsg{opacity:0;transition:opacity 1.2s;min-height:3rem}
+/* ivory */
+#why{background:var(--ivory);color:#2a2118}
+#why .small{color:#8a6a38}#why h2 em{color:#9b6f2a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;max-width:980px;width:100%;margin-top:4vh}
+.card{background:#fffaf0;border:1px solid #e0cfa8;padding:1.6rem 1.3rem;text-align:left;border-radius:3px;transition:.5s;box-shadow:0 8px 26px #5b3d1218}
+.card:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 20px 50px #5b3d1230;border-color:var(--gold)}
+.card b{font:500 .7rem var(--sans);letter-spacing:.3em;color:#a98a58}.card p{font:500 1.35rem/1.3 var(--serif);margin-top:.6rem;color:#2a2118}
+/* stats */
+#stats{background:#0a0a0f}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:3rem 2rem;max-width:900px;width:100%;margin-top:5vh}
+.st .n{font:300 clamp(3rem,9vw,5.4rem)/1 var(--serif);color:var(--gold2)}.st .l{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#a9a08c;margin-top:.5rem}
+/* note */
+#note{background:radial-gradient(ellipse at 50% 50%,#1a1410,#050403 75%)}
+.paper{max-width:600px;background:#f3ead8;color:#2c2318;text-align:left;padding:clamp(1.6rem,6vw,3.4rem);border-radius:3px;box-shadow:0 40px 100px #000;transform:rotate(-.6deg)}
+.paper p{font:500 clamp(1.1rem,2.6vw,1.3rem)/1.7 var(--serif);margin-bottom:1rem}
+.sign{font:2.3rem var(--hand);color:#5b3d12;transform:rotate(-3deg)}
+/* end */
+#end{background:radial-gradient(ellipse at 50% 60%,#1a140a,#000 70%)}
+.hrt{width:90px;filter:drop-shadow(0 0 24px #d8bd8a);animation:bt 2s ease-in-out infinite}@keyframes bt{50%{transform:scale(1.15)}}
+.hrt path{fill:#d8bd8a22;stroke:var(--gold);stroke-width:1.6}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style></head><body class="lock">
+<canvas id="fx"></canvas><canvas id="cf" style="position:fixed;inset:0;width:100%;height:100%;z-index:90;pointer-events:none"></canvas><div id="bar"></div>
+<button class="btn" id="music" style="display:none">♪ Music: Off</button>
+<div id="intro"><div class="small">Ek chhota sa gift</div><div class="n17 sweep">17</div><h1 class="serif mid"><em>Pravesh ke liye</em></h1><button class="btn" id="enter">Party shuru karo</button></div>
+<main id="main"></main>
+<script>
+/* ═════════ EDIT HERE — sab content yahin hai ═════════ */
+const C={
+ name:"Pravesh", age:17, date:"09 DECEMBER",
+ music:"",   // apni mp3 ka path, e.g. "music/song.mp3". Khali = built-in Happy Birthday tune. By default OFF.
+ reasons:["Tu mera kaam kar deta tha. Legend.","Class ka sabse dependable banda.","Tere saath bore hona impossible hai.","Mehnat ka dusra naam: Pravesh.","Dost aisa jo bina bole samajh jaye.","JEE ka grind, aur chehre pe smile.","Tere jokes pe hasna padta hai, mazboori hai.","Tu hai toh yaar life mast hai."],
+ stats:[[10,"saal ki dosti"],[17,"ka ho gaya bhai"],[1,"bench, hamesha saath"],[999,"hansi ke moments"]],
+ note:["Happy Birthday bhai! 17 ka ho gaya tu, ab toh thoda mature ban ja. (Nahi, mat banna.)","10 saal ho gaye dosti ko, aur har saal tu aur zyada awesome hi hua hai.","Dua hai ki tu apne saare dreams achieve kare, aur IIT Bombay wali party pakki hai. Treat teri taraf se!","Aaj bas enjoy kar, cake kha, aur padhai ko ek din ki chhutti de de."],
+ signature:"Your dost, always."
+};
+const $=(s,e=document)=>e.querySelector(s),N=C.name.toUpperCase();
+const R=(t,c='',d=0)=>`<div class="r ${c}" style="transition-delay:${d}s">${t}</div>`;
+const heart=`<svg class="hrt" viewBox="0 0 100 90"><path d="M50 82 C10 52 4 24 24 12 C38 4 48 14 50 24 C52 14 62 4 76 12 C96 24 90 52 50 82Z"/></svg>`;
+const cake=`<svg viewBox="0 0 300 260" id="cakesvg"><ellipse cx="150" cy="238" rx="130" ry="14" fill="#000" opacity=".5"/><rect x="40" y="150" width="220" height="84" rx="8" fill="#e9d9b4"/><rect x="40" y="150" width="220" height="84" rx="8" fill="none" stroke="#d8bd8a"/><path d="M40 158 q18 24 36 0 q18 24 36 0 q18 24 36 0 q18 24 36 0 q18 24 36 0 q18 24 36 0 V150 H40Z" fill="#d8bd8a"/><rect x="70" y="100" width="160" height="52" rx="8" fill="#f3ead8"/><path d="M70 108 q16 20 32 0 q16 20 32 0 q16 20 32 0 q16 20 32 0 q16 20 32 0 V100 H70Z" fill="#d8bd8a"/><g fill="#d8bd8a"><circle cx="70" cy="200" r="5"/><circle cx="110" cy="214" r="5"/><circle cx="150" cy="200" r="5"/><circle cx="190" cy="214" r="5"/><circle cx="230" cy="200" r="5"/></g>
+${[[105,'1'],[195,'7']].map(([x,n])=>`<rect x="${x-7}" y="52" width="14" height="50" rx="3" fill="#fff6dc" stroke="#d8bd8a"/><text x="${x}" y="90" text-anchor="middle" font-family="Georgia" font-size="22" fill="#8a6a38">${n}</text><g class="fl"><path d="M${x} 20 C${x-11} 34 ${x-9} 48 ${x} 50 C${x+9} 48 ${x+11} 34 ${x} 20Z" fill="#ffc94d"/><path d="M${x} 32 C${x-5} 40 ${x-4} 47 ${x} 48 C${x+4} 47 ${x+5} 40 ${x} 32Z" fill="#fff3c4"/></g>`).join('')}</svg>`;
+$('#main').innerHTML=`
+<section id="hero">${R('<div class="small">'+C.date+' · turning seventeen</div>')}
+${R(`<h1 class="big sweep">HAPPY BIRTHDAY,<br>${N}!</h1>`,'',.2)}
+${R(`<div class="n17 sweep">${C.age}</div>`,'',.4)}
+${R('<p class="serif mid" style="color:#cfc4aa;max-width:24ch"><em>Aaj tera din hai, bhai.</em> Poori party tere naam.</p>','',.7)}
+${R('<div class="small" style="margin-top:5vh;opacity:.6">scroll karo ↓</div>','',1)}</section>
+
+<section id="cake">${R('<div class="small">Make a wish</div>')}${R('<h2 class="serif mid">Moombatti pe tap kar, <em>phoonk maar!</em></h2>')}${R(cake)}<p id="cmsg" class="serif mid"><em>Teri har wish poori ho, bhai. ${C.age} mubarak!</em></p></section>
+
+<section id="why">${R('<div class="small">Tere baare mein</div>')}${R(`<h2 class="big" style="font-size:clamp(2rem,6vw,4.4rem)">Tujhe awesome banane wali <em>cheezein.</em></h2>`)}
+<div class="cards">${C.reasons.map((t,i)=>R(`<div class="card"><b>${String(i+1).padStart(2,'0')}</b><p>${t}</p></div>`,'',(i%4)*.12)).join('')}</div></section>
+
+<section id="stats">${R('<div class="small">Numbers don’t lie</div>')}<div class="st">${C.stats.map(([n,l])=>R(`<div><div class="n" data-n="${n}">0</div><div class="l">${l}</div></div>`)).join('')}</div></section>
+
+<section id="note">${R('<div class="small">Ek chhoti si note</div>')}
+${R(`<div class="paper"><p><b>Dear ${C.name},</b></p>${C.note.map(p=>`<p>${p}</p>`).join('')}<div class="sign">${C.signature}</div></div>`)}</section>
+
+<section id="end">${R(heart)}${R(`<h1 class="big sweep">HAPPY ${C.age}TH,<br>${N}!</h1>`)}${R('<p class="serif mid"><em>10 saal ho gaye. Party abhi baaki hai.</em></p>')}
+${R('<button class="btn" id="party">Aur confetti!</button>')}${R('<button class="btn" id="top" style="border-color:#555;color:#aaa">↑ Upar wapas</button>')}</section>`;
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');const n=e.target.querySelector('.n');if(n&&!n.dataset.d){n.dataset.d=1;const T=+n.dataset.n,t0=performance.now();(function u(t){const p=Math.min((t-t0)/1800,1);n.textContent=Math.round(T*(1-Math.pow(1-p,3)))+(T==999?'+':'');if(p<1)requestAnimationFrame(u)})(t0)}}),{threshold:.25});
+document.querySelectorAll('.r').forEach(e=>io.observe(e));
+/* confetti */
+const cf=$('#cf'),c2=cf.getContext('2d');let Q=[];const fit=()=>{cf.width=innerWidth;cf.height=innerHeight};fit();addEventListener('resize',fit);
+function burst(x,y){for(let k=0;k<150;k++){const a=Math.random()*6.28,v=Math.random()*10+3;Q.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-6,s:Math.random()*6+2,c:['#d8bd8a','#f3e2b8','#fff6dc','#b8955a','#fff'][k%5],l:1,r:Math.random()*6})}}
+(function lp(){c2.clearRect(0,0,cf.width,cf.height);Q=Q.filter(p=>p.l>0);for(const p of Q){p.vy+=.22;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.l-=.008;p.r+=.2;c2.globalAlpha=Math.max(p.l,0);c2.fillStyle=p.c;c2.save();c2.translate(p.x,p.y);c2.rotate(p.r);c2.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);c2.restore()}requestAnimationFrame(lp)})();
+/* stars */
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,S=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;S=Array.from({length:Math.min(100,W/9|0)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.3,v:Math.random()*.18+.04,p:Math.random()*6}))}rs();addEventListener('resize',rs);
+(function f(t){cx.clearRect(0,0,W,H);for(const s of S){s.y-=s.v;if(s.y<0){s.y=H;s.x=Math.random()*W}cx.globalAlpha=.25+.5*Math.abs(Math.sin(t/1800+s.p));cx.fillStyle='#f3e2b8';cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.3);cx.fill()}requestAnimationFrame(f)})(0);
+/* enter */
+$('#enter').onclick=()=>{$('#intro').style.opacity=0;burst(innerWidth/2,innerHeight/2);setTimeout(()=>{$('#intro').style.display='none';document.body.classList.remove('lock');$('#music').style.display='block'},1200);setTimeout(()=>burst(innerWidth/3,innerHeight/3),400);setTimeout(()=>burst(innerWidth*.7,innerHeight/3),700)};
+/* cake */
+$('#cakesvg').onclick=()=>{const s=$('#cakesvg');if(s.classList.contains('out'))return;s.classList.add('out');burst(innerWidth/2,innerHeight/2);$('#cmsg').style.opacity=1};
+$('#party').onclick=()=>{burst(innerWidth/2,innerHeight*.6);setTimeout(()=>burst(innerWidth*.25,innerHeight*.5),250);setTimeout(()=>burst(innerWidth*.75,innerHeight*.5),500)};
+$('#top').onclick=()=>scrollTo({top:0});
+addEventListener('scroll',()=>{$('#bar').style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+/* music: Happy Birthday tune, OFF by default */
+const M=[261.6,261.6,293.7,261.6,349.2,329.6,261.6,261.6,293.7,261.6,392,349.2,261.6,261.6,523.3,440,349.2,329.6,293.7,466.2,466.2,440,349.2,392,349.2];
+let mOn=false,mc,mg,mt,au,k=0;const mb=$('#music');
+mb.onclick=()=>{mOn=!mOn;mb.textContent='♪ Music: '+(mOn?'On':'Off');
+ if(C.music){au=au||Object.assign(new Audio(C.music),{loop:true});mOn?au.play():au.pause();return}
+ if(mOn){mc=mc||new(window.AudioContext||window.webkitAudioContext)();mc.resume();mg=mc.createGain();mg.gain.value=.9;mg.connect(mc.destination);
+  const tone=(f,d,v,ty)=>{const t=mc.currentTime,o=mc.createOscillator(),g=mc.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(mg);o.start(t);o.stop(t+d+.1)};
+  const play=()=>{const f=M[k++%M.length];tone(f,.9,.2,'triangle');tone(f*2,.6,.05,'sine');if(k%25==0)k=0};
+  play();mt=setInterval(play,520)}else{clearInterval(mt);mg&&mg.disconnect()}};
+</script></body></html>
